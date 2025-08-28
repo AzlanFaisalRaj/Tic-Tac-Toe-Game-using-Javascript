@@ -1,0 +1,140 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background: linear-gradient(45deg, 	#675656, #2b1818);
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+   text-align: center;
+}
+h1{
+    color: #fff;
+    font-size: 40px;
+    margin-top: 50px;
+}
+.container{
+    height: 60vh;
+    width: 400px;
+    background: #d4baa9;
+    padding: 30px; 
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(255px,255px, 255px,0.1); 
+   margin-top: 30px; 
+   margin-left: 35%;
+}
+
+.game{
+    height: 50vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+}
+.box{
+    height: 15vmin;
+    width: 25%;
+    border-radius: 10px;
+    box-shadow:  0 0 1rem rgba(0, 0, 0, 0.5);
+    border: none;
+    font-size: 8vmin;
+    background-color: #8f7453;
+    color: black;
+}
+#reset{
+padding: 1rem;
+font-size: 1rem;
+border-radius: 10px;
+background-color: #d4baa9;
+margin-top: 10px;
+}
+
+#newBtn{
+    padding: 1rem;
+    font-size: 1rem;
+    border-radius: 10px;
+    background-color: #d4baa9;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.msg-container{
+    /* position: absolute;
+    top: 10%;
+    left: 50%;
+    transform: translate(-50%, -50%); */
+    height: 100vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1.5rem;
+    overflow: hidden;
+}
+.msg-container p{
+    font-size: 2rem;
+    color: #fff;
+    font-weight: bold;
+}
+.hide{
+    display: none;
+}
+
+/* ...existing code... */
+
+/* Extra small devices (width <= 400px) */
+@media (max-width: 400px) {
+    h1 {
+        font-size: 1.2rem;
+        margin-top: 10px;
+    }
+    .container {
+        width: 100vw;
+        padding: 5px;
+        margin-top: 5px;
+        border-radius: 6px;
+    }
+    .game {
+        width: 100vw;
+        height: 30vh;
+        gap: 0.5vmin;
+    }
+    .box {
+        font-size: 3vmin;
+        width: 48%;
+        height: 8vmin;
+    }
+    #reset, #newBtn {
+        padding: 0.5rem;
+        font-size: 0.7rem;
+    }
+    .msg-container p {
+        font-size: 1rem;
+    }
+}
+
+/* Landscape mobile devices */
+@media (max-width: 600px) and (orientation: landscape) {
+    .container {
+        height: auto;
+        width: 100vw;
+        padding: 5px;
+        margin-top: 5px;
+    }
+    .game {
+        width: 100vw;
+        height: 25vh;
+        gap: 0.5vmin;
+    }
+    .box {
+        font-size: 3vmin;
+        width: 30%;
+        height: 7vmin;
+    }
+}
